@@ -49,16 +49,15 @@ export default function HomePage() {
         description={SITE_DESCRIPTION}
         path="/"
         image="/og-image.png"
-        twitterSite="@urbanbeautygarden"
         keywords={HOME_KEYWORDS}
         structuredData={structuredData}
       />
       <main>
         <Hero />
-        <Projects />
         <About />
-        <Capabilities />
         <Experience />
+        <Capabilities />
+        <Projects />
         <Timeline />
         <Credibility />
         <Blog />

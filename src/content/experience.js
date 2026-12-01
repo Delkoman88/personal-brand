@@ -2,62 +2,71 @@ export const experiences = [
   {
     id: 'TRP',
     company: 'TRYP México',
-    role: 'Strategy & Operations | Marketplace Health & B2B',
-    description: 'At Tryp, I connected marketplace operations with vendor performance and commercial priorities. My work covered supplier onboarding, B2B initiatives, quality and compliance, and coordination across distribution centers in Mexico City, Guadalajara, and Monterrey.',
+    role: 'Operations Manager | Analytical Lab, Compliance & Multi-City Operations',
+    description:
+      'As Operations Manager at Tryp, a regulated marketplace for legal cannabis-derived and CBD products, I built an in-house state-of-the-art HPLC analytical laboratory from scratch, implemented the quality system, Certificates of Analysis, and COFEPRIS compliance, and monetized the lab by providing third-party analytical testing services. I led operations teams of 15 to 20 people across Mexico City, Guadalajara, and Monterrey alongside 70 delivery personnel, connecting marketplace operations with vendor performance and B2B initiatives.',
     highlights: [
+      'Recovered the full laboratory investment within two years through third-party analytical testing services, with a second laboratory planned in Guadalajara.',
       'Led a logistics initiative to collect inventory from suppliers and distribute it across the three cities, improving product availability. Participating vendors increased sales by 35%.'
     ],
-    tags: ['Marketplace Operations', 'Vendor Performance', 'B2B', 'Logistics'],
+    tags: ['HPLC Laboratory', 'COFEPRIS Compliance', 'Quality Systems', 'Multi-City Operations', 'B2B & Logistics'],
     image: '/tryp.webp'
   },
   {
-    id: 'TRC',
-    company: 'TRACELAB CONSULTING',
-    role: 'Growth & Business Strategy Consultant',
-    description: 'At TraceLab, we combine growth consulting, business strategy, and operational design. We help brands structure SEO, content, acquisition, and measurement around their commercial priorities. My contribution focuses on SEO strategy, process design, and translating business needs into practical execution frameworks.',
+    id: 'INC',
+    company: 'INC Research (now Syneos Health)',
+    role: 'Clinical Data Analysis | International CRO (2011 to 2013)',
+    description:
+      'At INC Research (now Syneos Health), an international Contract Research Organization, I worked in clinical data analysis for global pharmaceutical programs in Parkinson disease and epilepsy. My work operated under FDA, COFEPRIS, and Mexican NOM-012 clinical trial regulations, in ongoing communication with physicians in Boston to support clinical data quality and regulatory compliance.',
     highlights: [
-      'Gods Beard Cult: completed growth consulting, including SEO guidance, content planning, and performance measurement.',
-      'Happy Bites: ongoing growth engagement covering SEO, paid media, email segmentation, and monthly reporting.'
+      'Supported international pharmaceutical clinical trials in Parkinson disease and epilepsy under FDA, COFEPRIS, and NOM-012 standards.',
+      'Maintained direct ongoing communication with clinical physicians in Boston.'
     ],
-    links: [
-      { label: 'Explore TraceLab', url: 'https://tracelabconsulting.com.mx/' },
-      { label: 'Growth consulting cases', url: 'https://tracelabconsulting.com.mx/services/growth' }
-    ],
-    tags: ['Growth Strategy', 'SEO & Content', 'Commercial Strategy', 'Measurement'],
-    image: '/tracelab.webp'
+    tags: ['Clinical Trials', 'FDA & COFEPRIS', 'NOM-012', 'Clinical Data Analysis', 'International Pharma'],
+    image: '/inc-research.svg'
   },
   {
-    id: 'URL',
-    company: 'URBN LEAVES',
-    role: 'AgTech Venture — Founder / Operations',
-    description: 'A Mexican AgTech venture focused on urban agriculture, hydroponics, and controlled-environment systems. The vision was to decentralize food production by enabling people to use available home space to grow and generate income. Explored modular production systems, traceability, sustainability, and blockchain integration.',
-    tags: ['AgTech', 'Hydroponics', 'Sustainability', 'Top 20 Green Innovation'],
+    id: 'TRC',
+    company: 'TRACELAB VENTURE BUILDERS',
+    role: 'Strategy, Operations & Digital Systems',
+    description:
+      'At TraceLab Venture Builders, I help founders, brands, and operationally complex businesses turn operational friction and growth priorities into clear, reliable digital systems. My work combines business strategy, product definition, operational design, and fast execution to define what should be built, in what order, and at the right level of complexity for the business.',
     highlights: [
-      'Selected by Entrepreneur magazine (2019) as one of the "60 rockstars de los emprendedores"',
-      'Invited to Shark Tank (2020)'
+      'Design and build operator-led systems, including web-first MVPs, internal platforms, admin backoffices, lightweight CRMs, and operational copilots.',
+      'Use AI-assisted development workflows to accelerate discovery, prototyping, and build cycles while maintaining business judgment and operational focus.',
+      'Bring compliance, traceability, and market readiness discipline to digital tools for regulated or operationally complex businesses.'
     ],
-    image: '/urbn.webp'
+    links: [
+      { label: 'Explore TraceLab', url: 'https://tracelabconsulting.com.mx/' }
+    ],
+    tags: ['Business Strategy', 'Operational Design', 'Digital Systems', 'Market Readiness', 'Regulated Industries'],
+    image: '/tracelab.webp'
   },
   {
     id: 'BJB',
     company: 'Baja Biotech',
-    role: 'Biotech Consultant / Co-Founder (2014-2017)',
+    role: 'Co-Founder & Biotech Consultant (2014 to 2017)',
     description:
-      'At Baja Biotech, I designed and commercialized tailored R&D solutions for biotechnology and molecular biology laboratories across Mexico and the United States. My work focused on genetics and molecular biology, helping connect research institutions in La Jolla, California, with laboratories in Mexico to support technology transfer and applied scientific innovation. I led technical sales, client training, and laboratory setup projects, contributing to cross-border collaboration and practical implementation in life sciences research environments.',
-    tags: ['Technical Sales', 'Biotech Consulting', 'Technology Transfer', 'Lab Setup'],
+      'At Baja Biotech, I co-founded and commercialized tailored R&D solutions for biotechnology and molecular biology laboratories across Mexico and the United States, including oligonucleotides (synthetic DNA). I connected research institutions in La Jolla, California, with laboratories in Mexico to support technology transfer, technical sales, client training, and laboratory setup projects.',
+    tags: ['Mexico to US Tech Transfer', 'Oligonucleotides & R&D', 'Technical Sales', 'Lab Setup'],
     image: '/baja-biotech.svg'
   },
   {
-    id: 'UBG',
-    company: 'URBAN BEAUTY GARDEN',
-    role: 'Experimental Urban Agriculture',
-    description: 'A living, experimental project combining urban agriculture, practical cultivation, and content creation. I am exploring how to integrate 3D printing into localized food systems through the design and testing of tools and growing solutions for small spaces. The long-term ambition is to establish a restaurant chain centered entirely on locally cultivated ingredients.',
-    tags: ['3D Printing', 'Maker Culture', 'Localized Food Systems', '@urbanbeautygarden'],
-    image: '/ubg.webp'
+    id: 'URL',
+    company: 'URBN LEAVES',
+    role: 'Co-Founder | AgTech Venture',
+    description:
+      'Co-founded a Mexican AgTech venture focused on urban agriculture, hydroponics, and controlled-environment systems, operating in Tijuana and Ensenada. Built modular production systems, traceability workflows, and commercial partnerships, including an alliance with Grupo Modelo.',
+    tags: ['AgTech', 'Hydroponics', 'Controlled Environments', 'Commercial Partnerships'],
+    highlights: [
+      'Selected by Entrepreneur magazine (2019) as one of the "60 rockstars de los emprendedores".',
+      'Invited to Shark Tank (2020) and established a commercial alliance with Grupo Modelo.'
+    ],
+    image: '/urbn.webp'
   }
 ];
 
 export const experienceGroups = [
-  { id: 'experience', title: 'Operations & Consulting', items: experiences.slice(0, 2) },
-  { id: 'biotech-agtech', title: 'Biotechnology & AgTech', items: [experiences[3], experiences[2], experiences[4]] },
+  { id: 'experience', title: 'Life Sciences & Regulated Operations', items: [experiences[3], experiences[1], experiences[0]] },
+  { id: 'biotech-agtech', title: 'Strategy Consulting & Ventures', items: [experiences[2], experiences[4]] },
 ];

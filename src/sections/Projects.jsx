@@ -12,7 +12,6 @@ const PROJECT_ACCENTS = {
   videovibe: 'var(--primary-container)',
   aqvarivs: 'var(--secondary-on-dark)',
   'beauty-studio-copilot': 'var(--primary-container)',
-  'viajero-sediento': 'var(--project-warm)',
 };
 
 function getProjectMedia(project) {
@@ -178,7 +177,7 @@ export default function Projects() {
     <section ref={sectionRef} id="projects" className="section-spacing bg-low" aria-labelledby="projects-heading">
       <div className="container">
         <div className="section-heading">
-          <h2 id="projects-heading" className="label-text">Selected projects</h2>
+          <h2 id="projects-heading" className="label-text">Applied AI &amp; digital systems</h2>
         </div>
 
         <div ref={showcaseRef} className="projects-showcase">

@@ -10,8 +10,8 @@ export default function Hero() {
           <h1 className="hero-stagger-2">{homeCopy.headline}</h1>
           <p className="hero-intro hero-stagger-3">{homeCopy.intro}</p>
           <div className="hero-actions hero-stagger-4">
-            <a href="#projects" className="btn-primary">
-              View projects <span aria-hidden="true">↗</span>
+            <a href="#experience" className="btn-primary">
+              View experience <span aria-hidden="true">↗</span>
             </a>
             <Link to="/cv/en" className="btn-secondary">Read CV in English</Link>
             <Link to="/cv/es" className="hero-cv-link" lang="es">Ver CV en español</Link>

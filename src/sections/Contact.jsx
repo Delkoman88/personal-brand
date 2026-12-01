@@ -21,7 +21,7 @@ export default function Contact() {
           <Link to="/cv/es" lang="es">Ver CV en español</Link>
           <a href="https://linktr.ee/delkoman" target="_blank" rel="noopener noreferrer">More links</a>
         </div>
-        <div className="contact-footer">© {new Date().getFullYear()} EDGAR MANCILLA SÁNCHEZ // APPLIED AI · OPERATIONS · BIOTECH</div>
+        <div className="contact-footer">© {new Date().getFullYear()} EDGAR MANCILLA SÁNCHEZ // BIOTECH PHD · OPERATIONS · STRATEGY</div>
       </div>
     </section>
   );

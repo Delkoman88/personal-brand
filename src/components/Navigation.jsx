@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 
-const HOME_SECTION_IDS = ['projects', 'about', 'capabilities', 'experience', 'biotech-agtech', 'timeline', 'credibility', 'blog', 'contact'];
+const HOME_SECTION_IDS = ['about', 'experience', 'biotech-agtech', 'capabilities', 'projects', 'timeline', 'credibility', 'blog', 'contact'];
 
 export default function Navigation() {
   const header = useRef(null);
@@ -69,23 +69,9 @@ export default function Navigation() {
       <div className="site-navigation-inner">
         <Link to="/" className="site-brand">
           <span className="site-brand-name">EDGAR MANCILLA SANCHEZ</span>
-          <span className="label-text">Applied AI · Operations · Biotech</span>
+          <span className="label-text">Biotech PhD · Operations · Strategy</span>
         </Link>
         <div className="site-nav-links">
-          <a
-            href={sectionHref('projects')}
-            className={`site-nav-link${isSectionActive('projects') ? ' is-active' : ''}`}
-            aria-current={isSectionActive('projects') ? 'location' : undefined}
-          >
-            Projects
-          </a>
-          <a
-            href={sectionHref('biotech-agtech')}
-            className={`site-nav-link${isSectionActive('biotech-agtech') ? ' is-active' : ''}`}
-            aria-current={isSectionActive('biotech-agtech') ? 'location' : undefined}
-          >
-            Biotech &amp; AgTech
-          </a>
           <a
             href={sectionHref('about')}
             className={`site-nav-link${isSectionActive('about') ? ' is-active' : ''}`}
@@ -99,6 +85,20 @@ export default function Navigation() {
             aria-current={isSectionActive('experience') ? 'location' : undefined}
           >
             Experience
+          </a>
+          <a
+            href={sectionHref('biotech-agtech')}
+            className={`site-nav-link${isSectionActive('biotech-agtech') ? ' is-active' : ''}`}
+            aria-current={isSectionActive('biotech-agtech') ? 'location' : undefined}
+          >
+            Ventures
+          </a>
+          <a
+            href={sectionHref('projects')}
+            className={`site-nav-link${isSectionActive('projects') ? ' is-active' : ''}`}
+            aria-current={isSectionActive('projects') ? 'location' : undefined}
+          >
+            AI Systems
           </a>
           <Link
             to="/blog"

@@ -1,9 +1,9 @@
 const timelineData = [
-  { year: '2025–Present', title: 'TraceLab Consulting' },
+  { year: '2025–Present', title: 'TraceLab Venture Builders' },
   { year: '2022–2025', title: 'Tryp México' },
   { year: '2017–2022', title: 'Urbn Leaves' },
   { year: '2014–2017', title: 'Baja Biotech' },
-  { year: '2013–2019', title: 'Academic Research' },
+  { year: '2013–2020', title: 'Academic Research' },
   { year: '2011–2013', title: 'INC Research / Syneos Health' },
 ];
 

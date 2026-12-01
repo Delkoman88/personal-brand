@@ -221,7 +221,6 @@ function buildHomePage(posts) {
     description: SITE_DESCRIPTION,
     pathName: '/',
     image: '/og-image.png',
-    twitterSite: '@urbanbeautygarden',
     keywords: HOME_KEYWORDS,
     structuredData
   });
@@ -249,10 +248,10 @@ function buildHomePage(posts) {
   const body = `
     <nav class="site-navigation" aria-label="Main navigation">
       <div class="site-navigation-inner">
-        <a href="/" class="site-brand"><span class="site-brand-name">EDGAR MANCILLA SANCHEZ</span><span class="label-text">Applied AI · Operations · Biotech</span></a>
+        <a href="/" class="site-brand"><span class="site-brand-name">EDGAR MANCILLA SANCHEZ</span><span class="label-text">Biotech PhD · Operations · Strategy</span></a>
         <div class="site-nav-links">
-          <a href="#projects" class="site-nav-link">Projects</a><a href="#biotech-agtech" class="site-nav-link">Biotech &amp; AgTech</a><a href="#about" class="site-nav-link">Profile</a>
-          <a href="#experience" class="site-nav-link">Experience</a><a href="/blog" class="site-nav-link">Blog</a><a href="/servicios" class="site-nav-link">Servicios</a><a href="#contact" class="site-nav-link">Contact</a>
+          <a href="#about" class="site-nav-link">Profile</a><a href="#experience" class="site-nav-link">Experience</a><a href="#biotech-agtech" class="site-nav-link">Ventures</a>
+          <a href="#projects" class="site-nav-link">AI Systems</a><a href="/blog" class="site-nav-link">Blog</a><a href="/servicios" class="site-nav-link">Servicios</a><a href="#contact" class="site-nav-link">Contact</a>
         </div>
       </div>
     </nav>
@@ -264,7 +263,7 @@ function buildHomePage(posts) {
             <h1 class="hero-stagger-2">${escapeHtml(homeCopy.headline)}</h1>
             <p class="hero-intro hero-stagger-3">${escapeHtml(homeCopy.intro)}</p>
             <div class="hero-actions hero-stagger-4">
-              <a href="#projects" class="btn-primary">View projects <span aria-hidden="true">↗</span></a>
+              <a href="#experience" class="btn-primary">View experience <span aria-hidden="true">↗</span></a>
               <a href="/cv/en" class="btn-secondary">Read CV in English</a>
               <a href="/cv/es" class="hero-cv-link" lang="es">Ver CV en español</a>
             </div>
@@ -272,9 +271,47 @@ function buildHomePage(posts) {
           <div class="hero-visual"><div class="hero-portrait"><div class="hero-portrait-frame"><picture><source srcset="/profile.webp" type="image/webp" /><img src="/profile.jpg" alt="Edgar Mancilla Sánchez" width="400" height="533" fetchpriority="high" decoding="async" /></picture></div></div></div>
         </div>
       </section>
+      <section id="about" class="section-spacing bg-surface" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-heading"><h2 id="about-heading" class="label-text">Profile</h2></div>
+          <div class="profile-copy"><h2>${escapeHtml(homeCopy.profileTitle)}</h2>${homeCopy.profile.map(text => `<p>${escapeHtml(text)}</p>`).join('')}</div>
+        </div>
+      </section>
+      ${experienceGroups.map(group => `
+        <section id="${group.id}" class="section-spacing bg-surface" aria-labelledby="${group.id}-heading">
+          <div class="container">
+            <div class="section-heading"><h2 id="${group.id}-heading" class="label-text">${escapeHtml(group.title)}</h2></div>
+            <div class="experience-list">
+              ${group.items.map(exp => `<article class="experience-item">
+                <div class="experience-marker" aria-hidden="true"></div>
+                <div class="experience-copy">
+                  <div><p class="label-text experience-meta">${escapeHtml(exp.role)}</p><h3 class="experience-title">${escapeHtml(exp.company)}</h3></div>
+                  <p class="experience-desc">${escapeHtml(exp.description)}</p>
+                  ${exp.highlights ? `<ul class="experience-highlights">${exp.highlights.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>` : ''}
+                  ${exp.links ? `<div class="experience-links">${exp.links.map(link => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)} ↗</a>`).join('')}</div>` : ''}
+                  <div class="experience-tag-list">${exp.tags.map(tag => `<span class="experience-tag">${escapeHtml(tag)}</span>`).join('')}</div>
+                </div>
+                <div class="experience-visual"><img src="${escapeHtml(exp.image)}" alt="${escapeHtml(exp.company)} visualization" loading="lazy" decoding="async" /></div>
+              </article>`).join('')}
+            </div>
+          </div>
+        </section>`).join('')}
+      <section id="capabilities" class="section-spacing bg-low" aria-labelledby="capabilities-heading">
+        <div class="container">
+          <div class="section-heading"><h2 id="capabilities-heading" class="label-text">Capabilities &amp; tools</h2></div>
+          <div class="capabilities-grid">${capabilities.map(cap => `<div class="card-elevated capability-card"><h3>${escapeHtml(cap.title)}</h3><p>${escapeHtml(cap.desc)}</p></div>`).join('')}</div>
+          <div class="tools-summary"><h3>How I build</h3>${homeCopy.workflow.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('')}
+            <dl class="tools-list">${toolGroups.map(group => `<div><dt>${escapeHtml(group.label)}</dt><dd>${escapeHtml(group.tools)}</dd></div>`).join('')}</dl>
+          </div>
+          <div class="services-promo" lang="es">
+            <div class="services-promo-copy"><span class="services-promo-badge">ES · México</span><p>¿Necesitas un agente para un proceso concreto?</p></div>
+            <a href="/servicios">Ver servicios de agentes de IA <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
       <section id="projects" class="section-spacing bg-low" aria-labelledby="projects-heading">
         <div class="container">
-          <div class="section-heading"><h2 id="projects-heading" class="label-text">Selected projects</h2></div>
+          <div class="section-heading"><h2 id="projects-heading" class="label-text">Applied AI &amp; digital systems</h2></div>
           <div class="projects-list">
             ${projects.map((project, index) => `
               <article class="project-item project-case project-case--${escapeHtml(project.id)}">
@@ -307,49 +344,11 @@ function buildHomePage(posts) {
           </div>
         </div>
       </section>
-      <section id="about" class="section-spacing bg-surface" aria-labelledby="about-heading">
-        <div class="container">
-          <div class="section-heading"><h2 id="about-heading" class="label-text">Profile</h2></div>
-          <div class="profile-copy"><h2>${escapeHtml(homeCopy.profileTitle)}</h2>${homeCopy.profile.map(text => `<p>${escapeHtml(text)}</p>`).join('')}</div>
-        </div>
-      </section>
-      <section id="capabilities" class="section-spacing bg-low" aria-labelledby="capabilities-heading">
-        <div class="container">
-          <div class="section-heading"><h2 id="capabilities-heading" class="label-text">Capabilities &amp; tools</h2></div>
-          <div class="capabilities-grid">${capabilities.map(cap => `<div class="card-elevated capability-card"><h3>${escapeHtml(cap.title)}</h3><p>${escapeHtml(cap.desc)}</p></div>`).join('')}</div>
-          <div class="tools-summary"><h3>How I build</h3>${homeCopy.workflow.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('')}
-            <dl class="tools-list">${toolGroups.map(group => `<div><dt>${escapeHtml(group.label)}</dt><dd>${escapeHtml(group.tools)}</dd></div>`).join('')}</dl>
-          </div>
-          <div class="services-promo" lang="es">
-            <div class="services-promo-copy"><span class="services-promo-badge">ES · México</span><p>¿Necesitas un agente para un proceso concreto?</p></div>
-            <a href="/servicios">Ver servicios de agentes de IA <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-      </section>
-      ${experienceGroups.map(group => `
-        <section id="${group.id}" class="section-spacing bg-surface" aria-labelledby="${group.id}-heading">
-          <div class="container">
-            <div class="section-heading"><h2 id="${group.id}-heading" class="label-text">${escapeHtml(group.title)}</h2></div>
-            <div class="experience-list">
-              ${group.items.map(exp => `<article class="experience-item">
-                <div class="experience-marker" aria-hidden="true"></div>
-                <div class="experience-copy">
-                  <div><p class="label-text experience-meta">${escapeHtml(exp.role)}</p><h3 class="experience-title">${escapeHtml(exp.company)}</h3></div>
-                  <p class="experience-desc">${escapeHtml(exp.description)}</p>
-                  ${exp.highlights ? `<ul class="experience-highlights">${exp.highlights.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>` : ''}
-                  ${exp.links ? `<div class="experience-links">${exp.links.map(link => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)} ↗</a>`).join('')}</div>` : ''}
-                  <div class="experience-tag-list">${exp.tags.map(tag => `<span class="experience-tag">${escapeHtml(tag)}</span>`).join('')}</div>
-                </div>
-                <div class="experience-visual"><img src="${escapeHtml(exp.image)}" alt="${escapeHtml(exp.company)} visualization" loading="lazy" decoding="async" /></div>
-              </article>`).join('')}
-            </div>
-          </div>
-        </section>`).join('')}
 
       <section id="timeline" class="section-spacing bg-low" aria-labelledby="timeline-heading">
         <div class="container">
           <div class="section-heading"><h2 id="timeline-heading" class="label-text">Historical Timeline</h2></div>
-          <p class="services-section-intro">Recent timeline highlights include TraceLab Consulting, Tryp Mexico, Urbn Leaves, Baja Biotech, academic research, and INC Research / Syneos Health.</p>
+          <p class="services-section-intro">Recent timeline highlights include TraceLab Venture Builders, Tryp Mexico, Urbn Leaves, Baja Biotech, academic research (2013 to 2020), and INC Research / Syneos Health.</p>
         </div>
       </section>
 
@@ -379,7 +378,7 @@ function buildHomePage(posts) {
             <a href="${LINKEDIN_URL}" target="_blank" rel="noopener noreferrer" class="btn-secondary">LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
           <div class="contact-links"><a href="/cv/en">Read CV in English</a><a href="/cv/es" lang="es">Ver CV en español</a><a href="https://linktr.ee/delkoman" target="_blank" rel="noopener noreferrer">More links</a></div>
-          <div class="contact-footer">© ${new Date().getFullYear()} EDGAR MANCILLA SÁNCHEZ // APPLIED AI · OPERATIONS · BIOTECH</div>
+          <div class="contact-footer">© ${new Date().getFullYear()} EDGAR MANCILLA SÁNCHEZ // BIOTECH PHD · OPERATIONS · STRATEGY</div>
         </div>
       </section>
     </main>`;
@@ -760,7 +759,6 @@ function buildCvPages() {
       pathName: page.path,
       keywords: page.keywords,
       image: '/og-image.png',
-      twitterSite: '@urbanbeautygarden',
       alternates: getCvAlternateLinks(),
       structuredData: buildCvStructuredData(page.locale)
     });

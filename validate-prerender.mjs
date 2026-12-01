@@ -126,17 +126,26 @@ function validateHomePage(failures) {
   expectIncludes(text, homeCopy.intro, '/: missing hero intro copy in initial HTML', failures);
   expectIncludes(text, HOME_TITLE, '/: homepage SEO title mismatch', failures);
   expectIncludes(html, SITE_DESCRIPTION, '/: homepage SEO description mismatch', failures);
-  expectRegex(html, /href="#projects"[^>]*class="btn-primary"[^>]*>View projects/, '/: missing primary projects CTA', failures);
+  expectRegex(html, /href="#experience"[^>]*class="btn-primary"[^>]*>View experience/, '/: missing primary experience CTA', failures);
   expectIncludes(html, 'href="/cv/en"', '/: missing English CV link', failures);
   expectIncludes(html, 'href="/cv/es"', '/: missing Spanish CV link', failures);
   expectIncludes(html, `href="mailto:${CONTACT_EMAIL}"`, '/: missing email link', failures);
   expectIncludes(html, `href="${LINKEDIN_URL}"`, '/: missing LinkedIn link', failures);
   expectIncludes(text, homeCopy.eyebrow, '/: missing scientific profile in hero', failures);
+  expectIncludes(text, 'hydroxyapatite', '/: missing doctoral thesis summary in profile', failures);
+  expectIncludes(text, 'HPLC', '/: missing Tryp analytical laboratory details', failures);
   expectIncludes(html, 'id="biotech-agtech"', '/: missing sector experience section', failures);
-  ['URBN LEAVES', 'Baja Biotech', 'URBAN BEAUTY GARDEN'].forEach(name => expectIncludes(text, name, `/: missing sector experience ${name}`, failures));
+  ['TRYP México', 'INC Research (now Syneos Health)', 'TRACELAB VENTURE BUILDERS', 'Baja Biotech', 'URBN LEAVES'].forEach(name => expectIncludes(text, name, `/: missing experience ${name}`, failures));
+  ['URBAN BEAUTY GARDEN', 'Viajero Sediento'].forEach(name => {
+    if (text.includes(name)) {
+      failures.push(`/: ${name} should not appear on the repositioned homepage`);
+    }
+  });
+  const aboutPosition = html.indexOf('id="about"');
+  const experiencePosition = html.indexOf('id="experience"');
   const projectPosition = html.indexOf('id="projects"');
-  if (projectPosition < 0 || projectPosition > html.indexOf('id="about"') || projectPosition > html.indexOf('id="capabilities"')) {
-    failures.push('/: projects must appear before profile and capabilities');
+  if (aboutPosition < 0 || experiencePosition < 0 || projectPosition < 0 || aboutPosition > experiencePosition || experiencePosition > projectPosition) {
+    failures.push('/: profile and experience must appear before applied AI projects');
   }
   projects.forEach(project => {
     expectIncludes(text, project.name, `/: missing project ${project.name}`, failures);
@@ -156,8 +165,10 @@ function validateHomePage(failures) {
   expectIncludes(html, 'Read CV in English', '/: missing English CV CTA in initial HTML', failures);
   expectIncludes(html, 'href="/servicios"', '/: missing Servicios nav link in initial HTML', failures);
   expectIncludes(html, 'Ver servicios de agentes de IA', '/: missing contextual Servicios link', failures);
-  expectIncludes(html, 'Operations &amp; Consulting', '/: missing selected experience section in initial HTML', failures);
+  expectIncludes(html, 'Life Sciences &amp; Regulated Operations', '/: missing selected experience section in initial HTML', failures);
+  expectIncludes(html, 'Strategy Consulting &amp; Ventures', '/: missing ventures section in initial HTML', failures);
   expectIncludes(html, 'TRYP México', '/: missing selected experience content in initial HTML', failures);
+  expectIncludes(html, 'Agents that ask for permission', '/: missing Agents that ask for permission blog post on homepage', failures);
   expectIncludes(html, 'Credibility &amp; Substance', '/: missing credibility section in initial HTML', failures);
 }
 

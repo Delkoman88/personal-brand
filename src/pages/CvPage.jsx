@@ -19,7 +19,6 @@ export default function CvPage({ locale }) {
         path={page.path}
         keywords={page.keywords}
         image="/og-image.png"
-        twitterSite="@urbanbeautygarden"
         htmlLang={page.lang}
         alternates={page.alternates}
         structuredData={page.structuredData}

@@ -3,11 +3,11 @@ import { useLocation } from 'react-router-dom';
 
 const sections = [
   { id: 'top', label: 'Top' },
-  { id: 'projects', label: 'Projects' },
   { id: 'about', label: 'Profile' },
-  { id: 'capabilities', label: 'Capabilities' },
   { id: 'experience', label: 'Experience' },
-  { id: 'biotech-agtech', label: 'Biotech' },
+  { id: 'biotech-agtech', label: 'Ventures' },
+  { id: 'capabilities', label: 'Capabilities' },
+  { id: 'projects', label: 'AI Systems' },
   { id: 'timeline', label: 'Timeline' },
   { id: 'blog', label: 'Blog' },
   { id: 'contact', label: 'Contact' },
@@ -17,7 +17,7 @@ export default function SectionDock() {
   const { pathname } = useLocation();
   const isHome = pathname === '/';
   const [visible, setVisible] = useState(false);
-  const [activeId, setActiveId] = useState('projects');
+  const [activeId, setActiveId] = useState('about');
 
   useEffect(() => {
     if (!isHome) return undefined;
