@@ -303,9 +303,9 @@ function buildHomePage(posts) {
           <div class="tools-summary"><h3>How I build</h3>${homeCopy.workflow.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('')}
             <dl class="tools-list">${toolGroups.map(group => `<div><dt>${escapeHtml(group.label)}</dt><dd>${escapeHtml(group.tools)}</dd></div>`).join('')}</dl>
           </div>
-          <div class="services-promo" lang="es">
-            <div class="services-promo-copy"><span class="services-promo-badge">ES · México</span><p>¿Necesitas un agente para un proceso concreto?</p></div>
-            <a href="/servicios">Ver servicios de agentes de IA <span aria-hidden="true">→</span></a>
+          <div class="services-promo">
+            <div class="services-promo-copy"><span class="services-promo-badge">Services · ES</span><p>Need an AI agent for a specific workflow?</p></div>
+            <a href="/servicios">View AI agent services <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>

@@ -30,13 +30,13 @@ export default function Capabilities() {
             ))}
           </dl>
         </div>
-        <div className="services-promo" lang="es">
+        <div className="services-promo">
           <div className="services-promo-copy">
-            <span className="services-promo-badge">ES · México</span>
-            <p>¿Necesitas un agente para un proceso concreto?</p>
+            <span className="services-promo-badge">Services · ES</span>
+            <p>Need an AI agent for a specific workflow?</p>
           </div>
           <Link to="/servicios">
-            Ver servicios de agentes de IA <span aria-hidden="true">→</span>
+            View AI agent services <span aria-hidden="true">→</span>
           </Link>
         </div>
       </div>

@@ -164,7 +164,7 @@ function validateHomePage(failures) {
   expectIncludes(html, 'Ver CV en español', '/: missing Spanish CV CTA in initial HTML', failures);
   expectIncludes(html, 'Read CV in English', '/: missing English CV CTA in initial HTML', failures);
   expectIncludes(html, 'href="/servicios"', '/: missing Servicios nav link in initial HTML', failures);
-  expectIncludes(html, 'Ver servicios de agentes de IA', '/: missing contextual Servicios link', failures);
+  expectIncludes(html, 'View AI agent services', '/: missing contextual Servicios link', failures);
   expectIncludes(html, 'Life Sciences &amp; Regulated Operations', '/: missing selected experience section in initial HTML', failures);
   expectIncludes(html, 'Strategy Consulting &amp; Ventures', '/: missing ventures section in initial HTML', failures);
   expectIncludes(html, 'TRYP México', '/: missing selected experience content in initial HTML', failures);
