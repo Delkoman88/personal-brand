@@ -1,0 +1,141 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1600" height="900" fill="#0C0D10"/>
+
+  <!-- Blueprint grid lines -->
+  <path d="M120 170H1480" stroke="#1A2628"/>
+  <path d="M120 450H1480" stroke="#1A2628"/>
+  <path d="M120 730H1480" stroke="#1A2628"/>
+  <path d="M400 120V780" stroke="#1A2628"/>
+  <path d="M800 120V780" stroke="#1A2628"/>
+  <path d="M1200 120V780" stroke="#1A2628"/>
+  <path d="M160 120V780" stroke="#1A2628" stroke-opacity="0.4"/>
+  <path d="M560 120V780" stroke="#1A2628" stroke-opacity="0.4"/>
+  <path d="M640 120V780" stroke="#1A2628" stroke-opacity="0.4"/>
+  <path d="M960 120V780" stroke="#1A2628" stroke-opacity="0.4"/>
+  <path d="M1040 120V780" stroke="#1A2628" stroke-opacity="0.4"/>
+  <path d="M1440 120V780" stroke="#1A2628" stroke-opacity="0.4"/>
+  <path d="M120 310H1480" stroke="#1A2628" stroke-opacity="0.4"/>
+  <path d="M120 590H1480" stroke="#1A2628" stroke-opacity="0.4"/>
+
+  <!-- Frame -->
+  <rect x="72" y="72" width="1456" height="756" stroke="#2E3F42" stroke-width="2"/>
+
+  <!-- Corner accents -->
+  <path d="M72 120 L140 120" stroke="#00F5FF" stroke-width="2"/>
+  <path d="M72 120 L72 188" stroke="#00F5FF" stroke-width="2"/>
+  <path d="M1528 120 L1460 120" stroke="#00F5FF" stroke-width="2"/>
+  <path d="M1528 120 L1528 188" stroke="#00F5FF" stroke-width="2"/>
+  <path d="M72 780 L140 780" stroke="#00F5FF" stroke-width="2"/>
+  <path d="M72 780 L72 712" stroke="#00F5FF" stroke-width="2"/>
+  <path d="M1528 780 L1460 780" stroke="#00F5FF" stroke-width="2"/>
+  <path d="M1528 780 L1528 712" stroke="#00F5FF" stroke-width="2"/>
+
+  <!-- Ambient glows -->
+  <circle cx="340" cy="445" r="220" fill="url(#bio_cyan_glow)"/>
+  <circle cx="800" cy="445" r="210" fill="url(#bio_purple_glow)"/>
+  <circle cx="1260" cy="445" r="220" fill="url(#bio_amber_glow)"/>
+
+  <!-- ── LEFT PANEL: AI SYNTHESIS & HYPOTHESIS DESIGN ── -->
+  <rect x="130" y="210" width="420" height="460" fill="#081518" stroke="#00F5FF" stroke-width="2"/>
+  <rect x="130" y="210" width="420" height="40" fill="#0D2328"/>
+  <rect x="148" y="224" width="12" height="12" fill="#00F5FF"/>
+  <text x="174" y="235" fill="#00F5FF" font-family="monospace" font-size="12" letter-spacing="2">01 // AI RESEARCH ENGINE</text>
+
+  <rect x="156" y="274" width="368" height="68" fill="#0A1E22" stroke="#1A4A50"/>
+  <text x="174" y="300" fill="#00F5FF" font-family="monospace" font-size="13">LITERATURE SYNTHESIS</text>
+  <text x="174" y="324" fill="#9BB6B8" font-family="monospace" font-size="11">cross-domain papers &amp; methods</text>
+
+  <rect x="156" y="360" width="368" height="68" fill="#0A1E22" stroke="#1A4A50"/>
+  <text x="174" y="386" fill="#00F5FF" font-family="monospace" font-size="13">SHARPER HYPOTHESES</text>
+  <text x="174" y="410" fill="#9BB6B8" font-family="monospace" font-size="11">experimental parameters before bench</text>
+
+  <rect x="156" y="446" width="368" height="68" fill="#0A1E22" stroke="#1A4A50"/>
+  <text x="174" y="472" fill="#CBAEFF" font-family="monospace" font-size="13">LEAN R&amp;D COORDINATION</text>
+  <text x="174" y="496" fill="#9BB6B8" font-family="monospace" font-size="11">multi-CRO orchestration &amp; data review</text>
+
+  <rect x="156" y="540" width="368" height="104" fill="#0D161A" stroke="#2E3F42"/>
+  <text x="174" y="568" fill="#4AB8C0" font-family="monospace" font-size="11"># front_end: compressed</text>
+  <text x="174" y="592" fill="#4AB8C0" font-family="monospace" font-size="11"># learning_curve: accelerated</text>
+  <text x="174" y="616" fill="#00F5FF" font-family="monospace" font-size="11"># iteration_cycles: faster</text>
+
+  <!-- Flow Left → Center -->
+  <path d="M550 440 H646" stroke="#00F5FF" stroke-width="4"/>
+  <polygon points="628,433 644,440 628,447" fill="#00F5FF"/>
+
+  <!-- ── CENTER PANEL: WET LAB + ROBOTICS BRIDGE ── -->
+  <rect x="646" y="236" width="308" height="408" fill="#100C1C" stroke="#CBAEFF" stroke-width="2.5"/>
+  <rect x="646" y="236" width="308" height="40" fill="#1F143A"/>
+  <text x="800" y="261" fill="#CBAEFF" font-family="monospace" font-size="12" letter-spacing="2" text-anchor="middle">02 // WET-LAB BRIDGE</text>
+
+  <!-- Stylized DNA double helix -->
+  <line x1="754" y1="318" x2="846" y2="318" stroke="#4AB8C0" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="774" y1="340" x2="826" y2="340" stroke="#4AB8C0" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="750" y1="400" x2="850" y2="400" stroke="#4AB8C0" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="774" y1="460" x2="826" y2="460" stroke="#4AB8C0" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="754" y1="482" x2="846" y2="482" stroke="#4AB8C0" stroke-width="2" stroke-opacity="0.65"/>
+  <path d="M750 305 C750 345, 850 365, 850 400 C850 435, 750 455, 750 495" stroke="#00F5FF" stroke-width="4.5" fill="none"/>
+  <path d="M850 305 C850 345, 750 365, 750 400 C750 435, 850 455, 850 495" stroke="#CBAEFF" stroke-width="4.5" fill="none"/>
+  <circle cx="800" cy="358" r="5" fill="#00F5FF"/>
+  <circle cx="800" cy="442" r="5" fill="#CBAEFF"/>
+
+  <rect x="674" y="518" width="252" height="100" fill="#180F2E" stroke="#571BC1"/>
+  <text x="800" y="546" fill="#FFFFFF" font-family="monospace" font-size="12" text-anchor="middle" letter-spacing="1">AI + ROBOTICS</text>
+  <text x="800" y="572" fill="#CBAEFF" font-family="monospace" font-size="11" text-anchor="middle">theory → physical assay</text>
+  <text x="800" y="596" fill="#9BB6B8" font-family="monospace" font-size="11" text-anchor="middle">closed-loop wet-lab runs</text>
+
+  <!-- Flow Center → Right -->
+  <path d="M954 440 H1050" stroke="#00F5FF" stroke-width="4"/>
+  <polygon points="1032,433 1048,440 1032,447" fill="#00F5FF"/>
+
+  <!-- ── RIGHT PANEL: VALIDATED BIOTECH & GOVERNANCE ── -->
+  <rect x="1050" y="210" width="420" height="460" fill="#0B1114" stroke="#FFB775" stroke-width="2"/>
+  <rect x="1050" y="210" width="420" height="40" fill="#1E1710"/>
+  <rect x="1068" y="224" width="12" height="12" fill="#FFB775"/>
+  <text x="1094" y="235" fill="#FFB775" font-family="monospace" font-size="12" letter-spacing="2">03 // RIGOR &amp; GOVERNANCE</text>
+
+  <rect x="1076" y="274" width="368" height="92" fill="#0A1E22" stroke="#1A4A50"/>
+  <text x="1094" y="302" fill="#00F5FF" font-family="monospace" font-size="13">BENCH VALIDATION</text>
+  <text x="1094" y="326" fill="#B9CACA" font-family="monospace" font-size="11">reproducible assays &amp; physical data</text>
+  <text x="1094" y="348" fill="#4AB8C0" font-family="monospace" font-size="11">biology verified in real conditions</text>
+
+  <rect x="1076" y="384" width="368" height="92" fill="#14111E" stroke="#571BC1"/>
+  <text x="1094" y="412" fill="#CBAEFF" font-family="monospace" font-size="13">REGULATION &amp; BIOETHICS</text>
+  <text x="1094" y="436" fill="#B9CACA" font-family="monospace" font-size="11">clear legal &amp; ethical frameworks</text>
+  <text x="1094" y="458" fill="#9A88C8" font-family="monospace" font-size="11">protecting ecosystems &amp; human safety</text>
+
+  <rect x="1076" y="494" width="368" height="92" fill="#14110E" stroke="#FFB775"/>
+  <text x="1094" y="522" fill="#FFB775" font-family="monospace" font-size="13">ACCELERATED R&amp;D ERA</text>
+  <text x="1094" y="546" fill="#B9CACA" font-family="monospace" font-size="11">agile teams · shorter timelines</text>
+  <text x="1094" y="568" fill="#FFB775" font-family="monospace" font-size="11">speed paired with scientific discipline</text>
+
+  <rect x="1076" y="604" width="368" height="40" fill="#081518" stroke="#2E3F42"/>
+  <text x="1094" y="629" fill="#00F5FF" font-family="monospace" font-size="11">traceable · validated · ethically governed</text>
+
+  <!-- Feedback loop underneath -->
+  <path d="M1260 670 V712 H340 V674" stroke="#00F5FF" stroke-width="1.5" stroke-dasharray="6 5" fill="none" stroke-opacity="0.75"/>
+  <polygon points="334,682 340,670 346,682" fill="#00F5FF"/>
+  <rect x="646" y="699" width="308" height="26" fill="#081518" stroke="#00F5FF" stroke-width="1"/>
+  <text x="800" y="716" fill="#00F5FF" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="1.5">ITERATION LOOP // DATA → NEXT HYPOTHESIS</text>
+
+  <!-- Top label -->
+  <text x="168" y="132" fill="#00F5FF" font-family="Arial, sans-serif" font-size="22" letter-spacing="5">BIOTECHNOLOGY R&amp;D // AI · ROBOTICS · REGULATION</text>
+
+  <!-- Bottom quote -->
+  <text x="168" y="792" fill="#B9CACA" font-family="Arial, sans-serif" font-size="26">Sharper hypotheses, leaner R&amp;D teams, and robotics closing the wet-lab gap.</text>
+
+  <defs>
+    <radialGradient id="bio_cyan_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(340 445) rotate(90) scale(220)">
+      <stop stop-color="#00F5FF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#00F5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bio_purple_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 445) rotate(90) scale(210)">
+      <stop stop-color="#571BC1" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#571BC1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bio_amber_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1260 445) rotate(90) scale(220)">
+      <stop stop-color="#FFB775" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFB775" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
