@@ -115,7 +115,7 @@ export const credibilityHighlights = [
   'PhD in Bioengineering',
   'Published Bone Biomaterials Research',
   'In-House HPLC Lab Buildout & Monetization',
-  'COFEPRIS, FDA & NOM-012 Regulatory Experience',
+  'COFEPRIS Regulatory Experience',
   'Multi-City Operations Leadership (CDMX, GDL, MTY)',
   'Mexico to US Life Sciences Technology Transfer',
   'Commercial Strategy & P&L Accountability',
